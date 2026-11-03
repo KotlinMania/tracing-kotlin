@@ -6,7 +6,7 @@
     "lang": "rust"
   },
   "target": {
-    "path": "src/commonMain/kotlin/io/github/kotlinmania/tracing",
+    "path": "src/common/commonMain/kotlin/io/github/kotlinmania/tracing",
     "lang": "kotlin"
   },
   "checks": {
