@@ -53,7 +53,7 @@ class LibTest {
                 target = "test-target",
                 level = Level.INFO,
                 file = "LibTest.kt",
-                line = 42,
+                line = 42u,
                 modulePath = "tracing::test",
             )
         val fieldSet = FieldSet(listOf("message", "status"))
@@ -64,7 +64,7 @@ class LibTest {
         assertEquals(1, loggedRecords.size)
         val rec = loggedRecords[0]
         assertEquals("LibTest.kt", rec.file())
-        assertEquals(42, rec.line())
+        assertEquals(42u, rec.line())
         assertEquals("tracing::test", rec.modulePath())
         assertEquals("event happened status=ok", rec.args().toString())
     }

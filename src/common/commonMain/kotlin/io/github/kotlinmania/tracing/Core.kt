@@ -216,7 +216,7 @@ public data class Metadata(
     public val fields: FieldSet = FieldSet.empty(),
     public val kind: Kind = Kind.EVENT,
     public val file: String? = null,
-    public val line: Int? = null,
+    public val line: UInt? = null,
     public val modulePath: String? = null,
     public val callsite: Callsite? = null,
 ) {
